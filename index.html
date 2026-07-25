@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WestCoastConleyCustomz | G-Body & Chevy Specialists</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        customBlue: '#00bfff',
+                        customBlueHover: '#33ccff',
+                        darkBg: '#0a0a0a',
+                        cardBg: '#141414',
+                        borderGray: '#262626'
+                    },
+                    boxShadow: {
+                        'neon': '0 0 15px rgba(0, 191, 255, 0.4)',
+                        'neon-lg': '0 0 25px rgba(0, 191, 255, 0.7)',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-darkBg text-gray-100 font-['Inter',sans-serif] antialiased selection:bg-customBlue selection:text-black">
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-darkBg/90 backdrop-blur-md border-b border-borderGray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-2 group">
+                <span class="font-['Teko'] text-3xl sm:text-4xl tracking-wider text-white uppercase group-hover:text-customBlue transition-colors">
+                    WestCoast<span class="text-customBlue">ConleyCustomz</span>
+                </span>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden md:flex items-center space-x-8 font-medium text-sm tracking-wide uppercase">
+                <a href="#services" class="hover:text-customBlue transition-colors">Services</a>
+                <a href="#gbody" class="hover:text-customBlue transition-colors">G-Body Hub</a>
+                <a href="#inventory" class="hover:text-customBlue transition-colors">Buy / Sell</a>
+                <a href="#about" class="hover:text-customBlue transition-colors">About</a>
+                <a href="#contact" class="hover:text-customBlue transition-colors">Contact</a>
+            </nav>
+
+            <!-- Call CTA Button -->
+            <div class="hidden sm:flex items-center">
+                <a href="tel:5551234567" class="bg-transparent border-2 border-customBlue text-customBlue px-5 py-2.5 rounded font-bold text-sm uppercase tracking-wider shadow-neon hover:bg-customBlue hover:text-black transition-all duration-300 transform hover:-translate-y-0.5">
+                    Call the Shop
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button id="menu-btn" class="md:hidden text-gray-300 hover:text-customBlue focus:outline-none">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-cardBg border-b border-borderGray px-4 pt-2 pb-6 space-y-3 font-medium uppercase tracking-wider">
+            <a href="#services" class="block py-2 hover:text-customBlue transition-colors">Services</a>
+            <a href="#gbody" class="block py-2 hover:text-customBlue transition-colors">G-Body Hub</a>
+            <a href="#inventory" class="block py-2 hover:text-customBlue transition-colors">Buy / Sell</a>
+            <a href="#about" class="block py-2 hover:text-customBlue transition-colors">About</a>
+            <a href="#contact" class="block py-2 hover:text-customBlue transition-colors">Contact</a>
+            <div class="pt-2">
+                <a href="tel:5551234567" class="block text-center bg-customBlue text-black font-bold py-3 rounded uppercase tracking-wider shadow-neon">
+                    Call the Shop
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden bg-gradient-to-b from-darkBg via-[#0f0f0f] to-darkBg">
+        <!-- Background Glow FX -->
+        <div class="absolute w-[500px] h-[500px] bg-customBlue/10 rounded-full blur-[120px] pointer-events-none -top-20 -left-20"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 text-center relative z-10">
+            <div class="inline-block border border-customBlue/40 bg-customBlue/10 px-4 py-1.5 rounded-full text-customBlue font-semibold text-xs sm:text-sm tracking-widest uppercase mb-6 shadow-neon animate-pulse">
+                Legit Business • Honest Pricing • Zero Runaround
+            </div>
+            
+            <h1 class="font-['Teko'] text-6xl sm:text-8xl lg:text-9xl tracking-tight uppercase text-white leading-none mb-6">
+                Built Right. <span class="text-customBlue drop-shadow-[0_0_15px_rgba(0,191,255,0.5)]">Priced Honest.</span>
+            </h1>
+            
+            <p class="max-w-2xl mx-auto text-gray-400 text-base sm:text-lg lg:text-xl mb-10 leading-relaxed">
+                Specializing in full-service G-Bodies (1978–1988), classic Corvettes, and custom performance mechanical work. Your trusted local shop for high-end builds and reliable daily service.
+            </p>
+
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4 sm:gap-6">
+                <a href="#contact" class="w-full sm:w-auto bg-customBlue text-black font-bold px-8 py-4 rounded text-base uppercase tracking-wider shadow-neon-lg hover:bg-customBlueHover transition-all duration-300 transform hover:-translate-y-1">
+                    Request a Quote
+                </a>
+                <a href="#gbody" class="w-full sm:w-auto bg-cardBg border border-borderGray text-white font-bold px-8 py-4 rounded text-base uppercase tracking-wider hover:border-customBlue hover:text-customBlue transition-all duration-300">
+                    Explore G-Bodies
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="py-24 bg-[#0d0d0d] border-t border-borderGray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-['Teko'] text-4xl sm:text-6xl uppercase tracking-wider text-white mb-2">Shop <span class="text-customBlue">Services</span></h2>
+                <p class="text-gray-400 text-sm sm:text-base uppercase tracking-widest">From standard mechanical repair to custom fabrication</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-cardBg border border-borderGray rounded-lg p-8 hover:border-customBlue transition-all duration-300 group hover:shadow-neon">
+                    <div class="w-14 h-14 bg-customBlue/10 border border-customBlue/30 rounded flex items-center justify-center text-customBlue text-2xl font-bold mb-6 group-hover:bg-customBlue group-hover:text-black transition-all">
+                        01
+                    </div>
+                    <h3 class="font-['Teko'] text-3xl uppercase tracking-wide text-white mb-3">G-Body Specialization</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Complete engine rebuilds, precision suspension tuning, custom rear-ends, and wiring restoration for 1978–1988 Monte Carlos, Regals, Cutlasses, and El Caminos.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-cardBg border border-borderGray rounded-lg p-8 hover:border-customBlue transition-all duration-300 group hover:shadow-neon">
+                    <div class="w-14 h-14 bg-customBlue/10 border border-customBlue/30 rounded flex items-center justify-center text-customBlue text-2xl font-bold mb-6 group-hover:bg-customBlue group-hover:text-black transition-all">
+                        02
+                    </div>
+                    <h3 class="font-['Teko'] text-3xl uppercase tracking-wide text-white mb-3">Chevy & Corvette Work</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Expert diagnostic care, high-performance upgrades, exhaust fabrication, and routine maintenance for classic and modern Chevrolet performance platforms.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-cardBg border border-borderGray rounded-lg p-8 hover:border-customBlue transition-all duration-300 group hover:shadow-neon">
+                    <div class="w-14 h-14 bg-customBlue/10 border border-customBlue/30 rounded flex items-center justify-center text-customBlue text-2xl font-bold mb-6 group-hover:bg-customBlue group-hover:text-black transition-all">
+                        03
+                    </div>
+                    <h3 class="font-['Teko'] text-3xl uppercase tracking-wide text-white mb-3">Full Mechanical Service</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Brakes, suspension, engine diagnostics, electrical troubleshooting, and general tune-ups delivered with absolute honesty and transparent pricing.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- G-BODY SPECIALIZATION HUB -->
+    <section id="gbody" class="py-24 bg-darkBg border-t border-borderGray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-customBlue font-semibold text-sm uppercase tracking-widest">The 1988 Cutoff & Beyond</span>
+                    <h2 class="font-['Teko'] text-4xl sm:text-6xl uppercase tracking-wider text-white mt-2 mb-6">
+                        Masters of the <span class="text-customBlue">G-Body</span> Era
+                    </h2>
+                    <p class="text-gray-400 text-base leading-relaxed mb-6">
+                        The G-body platform represents an absolute golden era of styling and rear-wheel drive performance. Ending officially in 1988, these cars demand specialized knowledge, respect, and meticulous hand-craftsmanship.
+                    </p>
+                    <ul class="space-y-4 text-gray-300 text-sm font-medium">
+                        <li class="flex items-center space-x-3">
+                            <span class="w-2 h-2 bg-customBlue rounded-full shadow-neon"></span>
+                            <span>Full frame-off restorations & chassis stiffening</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <span class="w-2 h-2 bg-customBlue rounded-full shadow-neon"></span>
+                            <span>LS swaps, transmission upgrades, and custom exhaust</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <span class="w-2 h-2 bg-customBlue rounded-full shadow-neon"></span>
+                            <span>Sourcing hard-to-find trim and mechanical components</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-cardBg border border-borderGray p-8 rounded-lg relative overflow-hidden shadow-2xl">
+                    <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-customBlue/10 rounded-full blur-2xl"></div>
+                    <h3 class="font-['Teko'] text-3xl uppercase text-white mb-4">Looking to Buy or Sell a G-Body?</h3>
+                    <p class="text-gray-400 text-sm mb-6">
+                        We don't just work on them—we buy clean G-bodies and offer legit deals on verified vehicles. No games, straight answers, and honest market pricing.
+                    </p>
+                    <a href="#contact" class="inline-block bg-transparent border-2 border-customBlue text-customBlue px-6 py-3 rounded font-bold text-sm uppercase tracking-wider hover:bg-customBlue hover:text-black transition-all">
+                        Inquire About Inventory
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INVENTORY / BUY & SELL -->
+    <section id="inventory" class="py-24 bg-[#0d0d0d] border-t border-borderGray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-['Teko'] text-4xl sm:text-6xl uppercase tracking-wider text-white mb-2">Current <span class="text-customBlue">Inventory</span></h2>
+                <p class="text-gray-400 text-sm sm:text-base uppercase tracking-widest">Hand-picked builds and verified custom rides</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Vehicle Card 1 -->
+                <div class="bg-cardBg border border-borderGray rounded-lg overflow-hidden group hover:border-customBlue transition-all">
+                    <div class="h-64 bg-[#1a1a1a] flex items-center justify-center relative border-b border-borderGray">
+                        <span class="text-gray-600 font-['Teko'] text-2xl uppercase tracking-wider">Vehicle Photo Placeholder</span>
+                        <span class="absolute top-4 left-4 bg-customBlue text-black font-bold text-xs uppercase px-3 py-1 rounded shadow-neon">Available</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-['Teko'] text-3xl uppercase text-white">1987 Buick Regal Grand National Spec</h3>
+                            <span class="text-customBlue font-bold text-lg">Inquire</span>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4">Fresh engine build, clean interior, completely gone through by our shop mechanics.</p>
+                        <a href="#contact" class="block text-center bg-transparent border border-customBlue text-customBlue py-2.5 rounded font-bold text-xs uppercase tracking-widest hover:bg-customBlue hover:text-black transition-all">
+                            Check Availability
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Vehicle Card 2 -->
+                <div class="bg-cardBg border border-borderGray rounded-lg overflow-hidden group hover:border-customBlue transition-all">
+                    <div class="h-64 bg-[#1a1a1a] flex items-center justify-center relative border-b border-borderGray">
+                        <span class="text-gray-600 font-['Teko'] text-2xl uppercase tracking-wider">Vehicle Photo Placeholder</span>
+                        <span class="absolute top-4 left-4 bg-customBlue text-black font-bold text-xs uppercase px-3 py-1 rounded shadow-neon">Available</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="font-['Teko'] text-3xl uppercase text-white">1986 Chevy Monte Carlo SS</h3>
+                            <span class="text-customBlue font-bold text-lg">Inquire</span>
+                        </div>
+                        <p class="text-gray-400 text-sm mb-4">Solid body, crisp suspension work, legendary styling ready for the weekend cruise.</p>
+                        <a href="#contact" class="block text-center bg-transparent border border-customBlue text-customBlue py-2.5 rounded font-bold text-xs uppercase tracking-widest hover:bg-customBlue hover:text-black transition-all">
+                            Check Availability
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-24 bg-darkBg border-t border-borderGray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-3xl">
+            <span class="text-customBlue font-semibold text-sm uppercase tracking-widest">Built on Integrity</span>
+            <h2 class="font-['Teko'] text-4xl sm:text-6xl uppercase tracking-wider text-white mt-2 mb-6">
+                The WestCoastConleyCustomz <span class="text-customBlue">Promise</span></h2>
+            <p class="text-gray-400 text-base sm:text-lg leading-relaxed mb-8">
+                We believe in old-school honesty and modern precision. When you bring your Corvette or G-Body to our shop, you aren't just another invoice number—you're working directly with craftsmen who live and breathe classic Chevrolet performance. No hidden fees, no unnecessary repairs—just top-tier work done right the first time.
+            </p>
+            <div class="inline-flex items-center space-x-2 text-customBlue font-bold uppercase tracking-wider text-sm border-b-2 border-customBlue pb-1">
+                <span>Family Owned & Operated</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-24 bg-[#0d0d0d] border-t border-borderGray">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div>
+                    <span class="text-customBlue font-semibold text-sm uppercase tracking-widest">Get In Touch</span>
+                    <h2 class="font-['Teko'] text-4xl sm:text-6xl uppercase tracking-wider text-white mt-2 mb-6">
+                        Let's Talk About Your <span class="text-customBlue">Build</span>
+                    </h2>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-8">
+                        Ready for service, looking to buy a G-Body, or need a custom quote? Give us a call or drop us a message below. We'll get back to you fast.
+                    </p>
+                    
+                    <div class="space-y-4 font-medium text-sm">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-10 h-10 bg-customBlue/10 border border-customBlue/30 rounded flex items-center justify-center text-customBlue">
+                                📞
+                            </div>
+                            <div>
+                                <span class="block text-gray-500 text-xs uppercase">Phone</span>
+                                <a href="tel:5551234567" class="text-white hover:text-customBlue text-lg transition-colors">(555) 123-4567</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center space-x-4">
+                            <div class="w-10 h-10 bg-customBlue/10 border border-customBlue/30 rounded flex items-center justify-center text-customBlue">
+                                📍
+                            </div>
+                            <div>
+                                <span class="block text-gray-500 text-xs uppercase">Location</span>
+                                <span class="text-white text-base">West Coast Shop Location</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-cardBg border border-borderGray p-8 rounded-lg shadow-xl">
+                    <form action="#" method="POST" class="space-y-6">
+                        <div>
+                            <label class="block text-xs uppercase tracking-widest text-gray-400 mb-2 font-medium">Your Name</label>
+                            <input type="text" required class="w-full bg-darkBg border border-borderGray rounded px-4 py-3 text-white focus:outline-none focus:border-customBe transition-colors">
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-widest text-gray-400 mb-2 font-medium">Phone Number</label>
+                            <input type="tel" required class="w-full bg-darkBg border border-borderGray rounded px-4 py-3 text-white focus:outline-none focus:border-customBlue transition-colors">
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-widest text-gray-400 mb-2 font-medium">How Can We Help?</label>
+                            <textarea rows="4" required class="w-full bg-darkBg border border-borderGray rounded px-4 py-3 text-white focus:outline-none focus:border-customBlue transition-colors"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-customBlue text-black font-bold py-3.5 rounded uppercase tracking-wider shadow-neon hover:bg-customBlueHover transition-all">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-darkBg border-t border-borderGray py-12 text-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <span class="font-['Teko'] text-2xl uppercase tracking-wider text-white block mb-2">
+                WestCoast<span class="text-customBlue">ConleyCustomz</span>
+            </span>
+            <p class="text-gray-500 text-xs uppercase tracking-widest mb-4">
+                Copyright © 2026 WestCoastConleyCustomz. All Rights Reserved.
+            </p>
+            <p class="text-gray-600 text-xs">
+                Honest G-Body & Chevy Mechanical Work.
+            </p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT FILE LINK -->
+    <script src="script.js"></script>
+</body>
+</html>
