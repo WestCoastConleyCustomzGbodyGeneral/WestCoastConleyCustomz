@@ -1,0 +1,54 @@
+/* ==========================================
+   WESTCOASTCONLEYCUSTOMZ - CUSTOM STYLES
+   ========================================== */
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #262626;
+    border-radius: 4px;
+    border: 1px solid #00bfff;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #00bfff;
+}
+
+/* Smooth Focus Rings */
+input:focus, textarea:focus {
+    border-color: #00bfff !important;
+    box-shadow: 0 0 10px rgba(0, 191, 255, 0.3);
+}
+
+/* Glow Utilities & Custom Animations */
+@keyframes neonPulse {
+    0%, 100% {
+        box-shadow: 0 0 15px rgba(0, 191, 255, 0.4);
+    }
+    50% {
+        box-shadow: 0 0 25px rgba(0, 191, 255, 0.7);
+    }
+}
+
+.neon-pulse-glow {
+    animation: neonPulse 3s infinite ease-in-out;
+}
+
+/* Subtle Card Hover Transformations */
+.group:hover {
+    transform: translateY(-2px);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Selection Styling */
+::selection {
+    background-color: #00bfff;
+    color: #000000;
+}
